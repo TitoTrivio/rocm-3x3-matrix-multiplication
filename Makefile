@@ -1,6 +1,6 @@
 all:
 	@mkdir -p bin
-	hipcc -o bin/main src/main.cpp
+	hipcc -O0 -o bin/main src/main.cpp
 
 clean:
 	rm -rf bin
